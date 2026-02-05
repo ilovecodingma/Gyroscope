@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GyroscopeApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#4361ee</item>
+        <item name="colorPrimaryDark">#3a0ca3</item>
+        <item name="colorAccent">#4cc9f0</item>
+        <item name="android:statusBarColor">#1a1a2e</item>
+        <item name="android:navigationBarColor">#1a1a2e</item>
+    </style>
+</resources>
